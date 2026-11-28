@@ -45,5 +45,5 @@ Already in place: one static page per section with its own `<title>`, meta descr
 
 - Keep every text size 16px; headings differ by weight only (user preference). Exception: icon glyphs inside previews.
 - Mobile: tested at 320, 390 and 768px. Phone styles live in each feature file (breakpoints 900px and 600px); tap targets at least 44px.
-- Location: `C:\Dev\rgblibrary-astro`, outside OneDrive so `node_modules` is not synced. Backup is git (push to GitHub later). The older plain-HTML version stays in OneDrive `CLAUDE CODE/Projects/rgblibrary`.
+- Location: `C:\Dev\rgblibrary-astro`, outside OneDrive so `node_modules` is not synced. Backup and deploys: GitHub `buenavistarouel-bit/mypersonallibrary` (public as of 2026-11-28; contains the GCash QR), branch `main`. Pushing to `main` redeploys on Vercel once the project is connected. The older plain-HTML version stays in OneDrive `CLAUDE CODE/Projects/rgblibrary`.
 - `dist/` uses root paths (`/_astro/...`), so it must be served (preview server or hosting); double-clicking `dist/index.html` will not work.
