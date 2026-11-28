@@ -39,7 +39,7 @@ An animation file can add `init(el, item)`, and may import a library (e.g. `impo
 
 ## SEO (later)
 
-Already in place: one static page per section with its own `<title>`, meta description, `<h1>` and Open Graph title/description. Still to do: set `site` in `astro.config.mjs` to the real domain (enables canonical URLs), add a sitemap (`@astrojs/sitemap`), social preview image, structured data.
+In place: one static page per section with its own `<title>`, meta description, `<h1>`, Open Graph title/description, and canonical URL (from `site` in `astro.config.mjs`). Sitemap at `/sitemap-index.xml` (`@astrojs/sitemap`, lists every page automatically) and `/robots.txt` (`src/pages/robots.txt.ts`). Still to do: social preview image, structured data, submit the sitemap in Google Search Console.
 
 ## Notes
 

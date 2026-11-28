@@ -36,6 +36,7 @@ const json = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="description" content={section.seo.description}>
   {canonical && <link rel="canonical" href={canonical}>}
+  <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content={section.seo.title}>
   <meta property="og:description" content={section.seo.description}>
