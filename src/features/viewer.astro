@@ -1,0 +1,106 @@
+---
+// Feature: large preview dialog with every copy option and previous / next. Opens on 'rgb:open'.
+---
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <div class="v-panel">
+    <div class="v-stage"><div class="v-scaler" id="v-scaler"></div></div>
+    <aside class="v-info" aria-label="Preview details">
+      <div class="v-top">
+        <span class="v-cat" id="v-cat"></span>
+        <button class="icon-btn" id="v-close" type="button" aria-label="Close preview"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <h2 id="v-title">Preview</h2>
+      <p class="v-sub" id="v-sub"></p>
+      <div class="badges" id="v-badges"></div>
+      <div class="ml-actions">
+        <button type="button" class="ml-btn ml-btn-soft" data-copy="prompt"><span>Copy prompt</span></button>
+        <button type="button" class="ml-btn ml-btn-solid" data-copy="code"><span>Copy code</span></button>
+      </div>
+      <button type="button" class="v-demo" data-copy="demo"><span>Copy with demo</span><small class="v-note">autoplay included</small></button>
+      <div class="v-prompt">
+        <p class="v-label">Prompt</p>
+        <p class="v-prompt-text" id="v-prompt"></p>
+        <button type="button" class="v-demo v-spec" data-copy="spec"><span>Copy full spec</span><small class="v-note">every value</small></button>
+      </div>
+      <div class="v-nav">
+        <button class="icon-btn" id="v-prev" type="button" aria-label="Previous animation"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <span class="v-pos" id="v-pos"></span>
+        <button class="icon-btn" id="v-next" type="button" aria-label="Next animation"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </aside>
+  </div>
+</dialog>
+
+<style is:global>
+  .v-panel { width: min(1040px, 94vw); max-height: 90vh; display: grid; grid-template-columns: 1fr 340px; overflow: hidden; border-radius: 20px; background: var(--surface); }
+  .v-stage { min-height: 460px; display: grid; place-items: center; overflow: hidden; background: var(--stage); }
+  .v-scaler { transform: scale(1.7); }
+  .v-info { display: flex; flex-direction: column; gap: 12px; padding: 20px; overflow-y: auto; }
+  .v-info > * { flex-shrink: 0; }
+  .v-top { display: flex; justify-content: space-between; align-items: center; }
+  .v-cat { color: var(--blue); font-weight: 600; }
+  .v-sub, .v-prompt-text, .v-pos, .v-note { color: var(--muted); }
+  .v-demo { width: 100%; display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); text-align: left; transition: .2s; }
+  .v-demo:hover { border-color: var(--blue); color: var(--blue); }
+  .v-note { margin-left: auto; }
+  .v-prompt { display: grid; gap: 8px; padding: 12px; border-radius: 12px; background: var(--soft); }
+  .v-label { font-weight: 600; }
+  .v-spec { background: var(--surface); }
+  .v-nav { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+  @media (max-width: 900px) {
+    .v-panel { grid-template-columns: 1fr; overflow-y: auto; }
+    .v-stage { min-height: 300px; }
+    .v-scaler { transform: scale(1.3); }
+  }
+  @media (max-width: 600px) {
+    .viewer { width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; }
+    .v-panel { width: 100vw; height: 100vh; height: 100dvh; max-height: none; border-radius: 0; }
+    .v-stage { min-height: 260px; }
+    .v-scaler { transform: scale(1.15); }
+    .v-info .icon-btn, .v-info .ml-btn, .v-demo { min-height: 44px; }
+    .v-info .icon-btn { width: 44px; }
+    #v-close { position: fixed; top: 12px; right: 12px; z-index: 2; }
+    .v-demo { flex-wrap: wrap; }
+    .v-demo span { white-space: nowrap; }
+  }
+</style>
+
+<script>
+  import { copy, textFor, readItem, mountInits } from '../lib/client';
+  const $ = (id: string) => document.getElementById(id)!;
+  const dlg = $('viewer') as HTMLDialogElement;
+  let cards: Element[] = [], vi = 0;
+
+  const show = (n: number) => {
+    if (!cards.length) return;
+    vi = (n + cards.length) % cards.length;
+    const card = cards[vi], it = readItem(card);
+    $('v-scaler').innerHTML = card.querySelector('.rgb-p')!.outerHTML;
+    mountInits($('v-scaler'));
+    $('v-cat').textContent = it.section;
+    $('v-title').textContent = it.title;
+    $('v-sub').textContent = it.desc;
+    $('v-badges').innerHTML = it.tags.map(t => `<span>${t}</span>`).join('');
+    $('v-prompt').textContent = textFor('prompt', card);
+    $('v-pos').textContent = `${vi + 1} / ${cards.length}`;
+    if (!dlg.open) dlg.showModal();
+  };
+
+  document.addEventListener('rgb:open', e => {
+    cards = [...document.querySelectorAll('.card[data-item]:not([hidden])')];
+    show(cards.indexOf((e as CustomEvent<Element>).detail));
+  });
+  $('v-close').addEventListener('click', () => dlg.close());
+  $('v-prev').addEventListener('click', () => show(vi - 1));
+  $('v-next').addEventListener('click', () => show(vi + 1));
+  dlg.addEventListener('click', e => {
+    if (e.target === dlg) return dlg.close();
+    const b = (e.target as Element).closest<HTMLElement>('[data-copy]');
+    if (b) copy(b, textFor(b.dataset.copy!, cards[vi]));
+  });
+  addEventListener('keydown', e => {
+    if (!dlg.open) return;
+    if (e.key === 'ArrowLeft') show(vi - 1);
+    if (e.key === 'ArrowRight') show(vi + 1);
+  });
+</script>

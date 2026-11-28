@@ -1,0 +1,25 @@
+{
+  "name": "Empty and error states",
+  "description": "Screens for empty, error and offline moments.",
+  "order": 350,
+  "seo": {
+    "title": "Empty and error states animations | RGBLibrary",
+    "description": "14 free empty and error states animations to copy. Screens for empty, error and offline moments."
+  },
+  "items": [
+    ["Retry spinner", "spin"],
+    ["Floating empty", "float"],
+    ["Skeleton to content", "skeleton"],
+    ["Offline pulse", "pulse"],
+    ["Search ripple", "ripple"],
+    ["Lost pin", "pin"],
+    ["Success check", "check"],
+    ["Maintenance rays", "sun"],
+    ["Upgrade glow", "gborder"],
+    ["Error wobble", "wobble"],
+    ["Back online toast", "toast"],
+    ["Coming soon typewriter", "type"],
+    ["Empty inbox bell", "bell"],
+    ["Rate limit bar", "bar"]
+  ]
+}

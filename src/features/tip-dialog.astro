@@ -1,0 +1,36 @@
+---
+// Feature: GCash QR dialog. Opens on 'rgb:open-tip' (sent by the coffee banner).
+const QR = '/assets/gcash-qr.jpg';
+const NAME = 'RO**L B.';
+---
+<dialog class="tip" id="tip" aria-labelledby="tip-title">
+  <div class="tip-panel">
+    <button class="icon-btn tip-close" id="tip-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <span class="tip-cup" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg></span>
+    <h2 id="tip-title">Buy Rouel a coffee</h2>
+    <p class="tip-sub">Scan with GCash or any InstaPay bank app. Any amount helps. Salamat!</p>
+    <a class="tip-qr" href={QR} target="_blank" rel="noopener" aria-label="Open the GCash QR full size"><img src={QR} alt="GCash QR code" loading="lazy" width="220" height="410"></a>
+    <p class="tip-name">Account name <b>{NAME}</b></p>
+    <a class="tip-save" href={QR} download="RGBLibrary-GCash-QR.jpg">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 10l5 5 5-5M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>
+      <span>Save QR</span>
+    </a>
+  </div>
+</dialog>
+
+<style is:global>
+  .tip-panel { position: relative; width: min(400px, 92vw); max-height: 92vh; overflow-y: auto; display: grid; justify-items: center; gap: 12px; padding: 28px 24px; text-align: center; border-radius: 20px; background: var(--surface); }
+  .tip-close { position: absolute; top: 12px; right: 12px; }
+  .tip-cup { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; color: #fff; background: linear-gradient(135deg, var(--blue), var(--deep)); }
+  .tip-sub, .tip-name { color: var(--muted); }
+  .tip-name b { color: var(--ink); }
+  .tip-qr img { display: block; width: 220px; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+  .tip-save { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 999px; font-weight: 600; color: #fff; background: linear-gradient(90deg, var(--blue), var(--deep)); }
+</style>
+
+<script>
+  const dlg = document.getElementById('tip') as HTMLDialogElement;
+  document.addEventListener('rgb:open-tip', () => dlg.showModal());
+  document.getElementById('tip-close')!.addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+</script>

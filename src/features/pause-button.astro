@@ -1,0 +1,23 @@
+---
+// Feature: pause / play every looping animation on the page.
+---
+<button id="pause-all" class="pause-btn" type="button">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="pause-ico" d="M9 5v14M15 5v14"/></svg>
+  <span id="pause-lbl">Pause animations</span>
+</button>
+
+<style is:global>
+  .pause-btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-weight: 500; }
+  .pause-btn:hover { border-color: var(--blue); color: var(--blue); }
+  .paused .rgb-p *, .paused .rgb-p *::before, .paused .rgb-p *::after { animation-play-state: paused !important; }
+</style>
+
+<script>
+  let paused = false;
+  document.getElementById('pause-all')!.addEventListener('click', () => {
+    paused = !paused;
+    document.body.classList.toggle('paused', paused);
+    document.getElementById('pause-lbl')!.textContent = paused ? 'Play animations' : 'Pause animations';
+    document.getElementById('pause-ico')!.setAttribute('d', paused ? 'M7 4l12 8-12 8z' : 'M9 5v14M15 5v14');
+  });
+</script>

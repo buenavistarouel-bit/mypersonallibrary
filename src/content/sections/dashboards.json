@@ -1,0 +1,25 @@
+{
+  "name": "Dashboards",
+  "description": "KPIs and charts for apps and teams.",
+  "order": 360,
+  "seo": {
+    "title": "Dashboards animations | RGBLibrary",
+    "description": "14 free dashboards animations to copy. KPIs and charts for apps and teams."
+  },
+  "items": [
+    ["Revenue chart", "chart"],
+    ["Goal ring", "ring"],
+    ["Loading cards", "skeleton"],
+    ["KPI board", "dashboard"],
+    ["Traffic line", "line"],
+    ["Share donut", "donut"],
+    ["Live equalizer", "eq"],
+    ["Count-up revenue", "count"],
+    ["Capacity gauge", "liquid"],
+    ["Rows update", "table"],
+    ["Alert toast", "toast"],
+    ["Region globe", "globe"],
+    ["Progress bar", "bar"],
+    ["Trend waves", "waves"]
+  ]
+}

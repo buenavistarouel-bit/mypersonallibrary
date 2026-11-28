@@ -1,0 +1,25 @@
+{
+  "name": "Industry dashboards",
+  "description": "Dashboards shaped for a trade.",
+  "order": 370,
+  "seo": {
+    "title": "Industry dashboards animations | RGBLibrary",
+    "description": "14 free industry dashboards animations to copy. Dashboards shaped for a trade."
+  },
+  "items": [
+    ["Clinic visits chart", "chart"],
+    ["Store target bar", "bar"],
+    ["Fleet orbit", "orbit"],
+    ["Delivery pin", "pin"],
+    ["Hotel occupancy ring", "ring"],
+    ["Restaurant orders", "table"],
+    ["Bank balance count", "count"],
+    ["Gym progress gauge", "liquid"],
+    ["Real estate board", "dashboard"],
+    ["School grades donut", "donut"],
+    ["Smart home toggle", "toggle"],
+    ["Crypto line", "line"],
+    ["Warehouse scan", "scan"],
+    ["Weather widget", "sun"]
+  ]
+}

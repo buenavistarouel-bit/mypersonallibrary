@@ -1,0 +1,36 @@
+---
+// Feature: list of sections in the sidebar (real links, one page each), with counts and an active indicator.
+import type { Section } from '../lib/site';
+interface Props { sections: Section[]; current: Section }
+const { sections, current } = Astro.props;
+---
+<nav class="side-nav" id="side-nav" aria-label="Sections">
+  <span class="side-indicator" id="side-indicator" aria-hidden="true"></span>
+  {sections.map(s => (
+    <a href={s.path} class={s.id === current.id ? 'active' : undefined} aria-current={s.id === current.id ? 'page' : undefined}>{s.name}<span>{s.items.length}</span></a>
+  ))}
+</nav>
+
+<style is:global>
+  .side-nav { position: relative; flex: 1; min-height: 0; overflow-y: auto; display: grid; align-content: start; gap: 2px; margin: 0 -8px; padding: 0 8px; }
+  .side-indicator { position: absolute; left: 8px; right: 8px; top: 0; height: 0; border-radius: 10px; background: linear-gradient(90deg, var(--blue), var(--deep)); }
+  .side-nav a { position: relative; display: flex; justify-content: space-between; gap: 8px; padding: 7px 12px; border-radius: 10px; }
+  .side-nav a:hover:not(.active) { background: var(--soft); }
+  .side-nav a.active { color: #fff; }
+  .side-nav a span { color: var(--muted); }
+  .side-nav a.active span { color: #dbe7ff; }
+  @media (max-width: 900px) { .side-nav a { padding: 10px 12px; } }
+</style>
+
+<script>
+  const nav = document.getElementById('side-nav')!, ind = document.getElementById('side-indicator')!;
+  const move = () => {
+    const a = nav.querySelector<HTMLElement>('a.active');
+    if (!a) return;
+    ind.style.height = a.offsetHeight + 'px';
+    ind.style.transform = `translateY(${a.offsetTop}px)`;
+  };
+  move();
+  nav.querySelector('a.active')?.scrollIntoView({ block: 'nearest' });
+  addEventListener('resize', move);
+</script>

@@ -1,0 +1,25 @@
+{
+  "name": "Builders and editors",
+  "description": "Canvases people build things in.",
+  "order": 440,
+  "seo": {
+    "title": "Builders and editors animations | RGBLibrary",
+    "description": "14 free builders and editors animations to copy. Canvases people build things in."
+  },
+  "items": [
+    ["Panel fold", "sidebar"],
+    ["Block lift", "lift"],
+    ["Canvas zoom", "zoom"],
+    ["Board move", "kanban"],
+    ["Layer drawer", "drawer"],
+    ["Toolbar dropdown", "dropdown"],
+    ["Grid canvas", "gridfloor"],
+    ["Field toggle", "toggle"],
+    ["Publish check", "check"],
+    ["Slide carousel", "carousel"],
+    ["Color slider", "slider"],
+    ["Sheet chart", "chart"],
+    ["Form steps", "stepper"],
+    ["Element tooltip", "tooltip"]
+  ]
+}

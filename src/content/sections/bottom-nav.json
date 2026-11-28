@@ -1,0 +1,25 @@
+{
+  "name": "Bottom navigation",
+  "description": "Tab bars for phone apps.",
+  "order": 460,
+  "seo": {
+    "title": "Bottom navigation animations | RGBLibrary",
+    "description": "14 free bottom navigation animations to copy. Tab bars for phone apps."
+  },
+  "items": [
+    ["Sliding pill", "tabbar"],
+    ["Center button pulse", "pulse"],
+    ["Bouncing dot", "dots"],
+    ["Ripple tab", "ripple"],
+    ["Badge bell", "bell"],
+    ["Sheet from tab", "sheet"],
+    ["Morph tab", "morph"],
+    ["Burger tab", "burger"],
+    ["Like tab", "like"],
+    ["Glow tab", "gborder"],
+    ["Tab underline", "underline"],
+    ["Tab tooltip", "tooltip"],
+    ["Stepper tabs", "stepper"],
+    ["Wobble tab", "wobble"]
+  ]
+}

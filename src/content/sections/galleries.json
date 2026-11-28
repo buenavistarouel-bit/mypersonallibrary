@@ -1,0 +1,25 @@
+{
+  "name": "Galleries and media",
+  "description": "Images, sliders and players.",
+  "order": 70,
+  "seo": {
+    "title": "Galleries and media animations | RGBLibrary",
+    "description": "14 free galleries and media animations to copy. Images, sliders and players."
+  },
+  "items": [
+    ["Photo marquee", "marquee"],
+    ["Zoom-in photo", "zoom"],
+    ["Photo shine", "shimmer"],
+    ["Slide carousel", "carousel"],
+    ["Before and after", "beforeafter"],
+    ["Circle reveal", "circle"],
+    ["Card fan", "deck"],
+    ["Flip photo", "flip"],
+    ["Floating photo", "float"],
+    ["Curtain wipe", "curtain"],
+    ["Audio bars", "eq"],
+    ["Rise photo", "rise"],
+    ["Tilt photo", "tilt"],
+    ["Lift photo", "lift"]
+  ]
+}

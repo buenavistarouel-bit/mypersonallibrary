@@ -1,0 +1,25 @@
+{
+  "name": "Smooth scroll",
+  "description": "Weighted, gentle scroll effects.",
+  "order": 300,
+  "seo": {
+    "title": "Smooth scroll animations | RGBLibrary",
+    "description": "14 free smooth scroll animations to copy. Weighted, gentle scroll effects."
+  },
+  "items": [
+    ["Velocity marquee", "marquee"],
+    ["Floating scene", "float"],
+    ["Scroll progress", "bar"],
+    ["Smooth carousel", "carousel"],
+    ["Parallax rise", "rise"],
+    ["Zoom section", "zoom"],
+    ["Wave scroll", "waves"],
+    ["Ring progress", "ring"],
+    ["Line path", "line"],
+    ["Stripe flow", "stripes"],
+    ["Grid glide", "gridfloor"],
+    ["Particle drift", "particles"],
+    ["Section curtain", "curtain"],
+    ["Cube steps", "cube"]
+  ]
+}

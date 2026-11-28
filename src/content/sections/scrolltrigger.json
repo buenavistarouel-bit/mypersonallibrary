@@ -1,0 +1,25 @@
+{
+  "name": "ScrollTrigger",
+  "description": "Pinned and scrubbed scroll stories.",
+  "order": 250,
+  "seo": {
+    "title": "ScrollTrigger animations | RGBLibrary",
+    "description": "14 free scrolltrigger animations to copy. Pinned and scrubbed scroll stories."
+  },
+  "items": [
+    ["Progress scrub", "bar"],
+    ["Stacking cards", "lift"],
+    ["Counter ring", "ring"],
+    ["Word fill", "marker"],
+    ["Horizontal track", "carousel"],
+    ["Clip reveal", "circle"],
+    ["Before and after scrub", "beforeafter"],
+    ["Pinned steps", "stepper"],
+    ["Count on scroll", "count"],
+    ["Line on scroll", "line"],
+    ["Batch rows", "table"],
+    ["Section wipe", "curtain"],
+    ["Velocity marquee", "marquee"],
+    ["Rotate object", "cube"]
+  ]
+}

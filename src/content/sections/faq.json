@@ -1,0 +1,25 @@
+{
+  "name": "FAQ and accordions",
+  "description": "Panels that open and close.",
+  "order": 120,
+  "seo": {
+    "title": "FAQ and accordions animations | RGBLibrary",
+    "description": "14 free faq and accordions animations to copy. Panels that open and close."
+  },
+  "items": [
+    ["Smooth accordion", "accordion"],
+    ["Answer toggle", "toggle"],
+    ["Answer fade-in", "rise"],
+    ["Chat FAQ", "chat"],
+    ["Dropdown answer", "dropdown"],
+    ["Plus to close", "burger"],
+    ["Tooltip help", "tooltip"],
+    ["Search loading", "skeleton"],
+    ["Step guide", "stepper"],
+    ["Checked answers", "check"],
+    ["Help drawer", "drawer"],
+    ["Answer sheet", "sheet"],
+    ["Typed answer", "type"],
+    ["Highlighted answer", "marker"]
+  ]
+}

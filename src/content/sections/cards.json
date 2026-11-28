@@ -1,0 +1,25 @@
+{
+  "name": "Cards and features",
+  "description": "Content blocks that react to the pointer.",
+  "order": 60,
+  "seo": {
+    "title": "Cards and features animations | RGBLibrary",
+    "description": "14 free cards and features animations to copy. Content blocks that react to the pointer."
+  },
+  "items": [
+    ["Flip card", "flip"],
+    ["Lift card", "lift"],
+    ["Tilt card", "tilt"],
+    ["Glow border card", "gborder"],
+    ["Card deck fan", "deck"],
+    ["Shine card", "shimmer"],
+    ["Kanban card", "kanban"],
+    ["Stat card", "dashboard"],
+    ["Before and after card", "beforeafter"],
+    ["Carousel card", "carousel"],
+    ["Zoom card", "zoom"],
+    ["Floating card", "float"],
+    ["Ring card", "ring"],
+    ["Chart card", "chart"]
+  ]
+}

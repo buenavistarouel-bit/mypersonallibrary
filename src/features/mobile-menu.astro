@@ -1,0 +1,40 @@
+---
+// Feature: on small screens, a pinned top bar with a menu button that slides the sidebar in.
+// Without this file, the sidebar simply stacks above the content on phones.
+import { SITE } from '../lib/site';
+import { ph } from '../lib/anim-helpers';
+---
+<div class="mbar">
+  <a class="mbar-brand" href="/"><img src={ph(64, 64, 'RGB')} alt="" width="32" height="32"><b>{SITE.name}</b></a>
+  <button class="icon-btn" id="menu-btn" type="button" aria-label="Open sections" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</div>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<style is:global>
+  .mbar, .scrim { display: none; }
+  @media (max-width: 900px) {
+    .mbar { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; margin: -16px -16px 16px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--line); }
+    .main > .mbar { position: sticky; }
+    .mbar-brand { display: flex; align-items: center; gap: 10px; }
+    .mbar-brand img { width: 32px; height: 32px; border-radius: 9px; }
+    .mbar .icon-btn { width: 44px; height: 44px; }
+    .sidebar { position: fixed; left: 0; top: 0; width: min(300px, 85vw); height: 100vh; height: 100dvh; transform: translateX(-100%); transition: transform .3s ease; }
+    .sidebar.open { transform: none; box-shadow: var(--shadow); }
+    .main > .scrim, .scrim { display: block; position: fixed; inset: 0; z-index: 25; background: rgba(7,18,43,.5); opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .scrim.show { opacity: 1; pointer-events: auto; }
+    body.menu-open { overflow: hidden; }
+  }
+</style>
+
+<script>
+  const side = document.getElementById('sidebar')!, scrim = document.getElementById('scrim')!, btn = document.getElementById('menu-btn')!;
+  const set = (open: boolean) => {
+    side.classList.toggle('open', open);
+    scrim.classList.toggle('show', open);
+    document.body.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => set(true));
+  scrim.addEventListener('click', () => set(false));
+  addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+</script>

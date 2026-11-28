@@ -1,0 +1,25 @@
+{
+  "name": "Client portals",
+  "description": "Where clients log in.",
+  "order": 390,
+  "seo": {
+    "title": "Client portals animations | RGBLibrary",
+    "description": "14 free client portals animations to copy. Where clients log in."
+  },
+  "items": [
+    ["Portal sidebar", "sidebar"],
+    ["Invoice paid toast", "toast"],
+    ["File list loading", "skeleton"],
+    ["Approval check", "check"],
+    ["Project stepper", "stepper"],
+    ["Upload progress", "bar"],
+    ["Messages chat", "chat"],
+    ["Booking pin", "pin"],
+    ["Files table", "table"],
+    ["Portal dashboard", "dashboard"],
+    ["Sign here underline", "underline"],
+    ["Progress ring", "ring"],
+    ["Notice bell", "bell"],
+    ["Client login", "login"]
+  ]
+}

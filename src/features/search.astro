@@ -1,0 +1,36 @@
+---
+// Feature: search box. Hides cards on this page whose title does not match, then sends 'rgb:filter'.
+// Press / to focus. A ?q= in the URL pre-fills it (used by the empty state's jump links).
+---
+<label class="search">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <input id="search" type="search" placeholder="Search" autocomplete="off" aria-label="Search animations in this section">
+  <kbd aria-hidden="true">/</kbd>
+</label>
+
+<style is:global>
+  .search { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+  .search:focus-within { border-color: var(--blue); }
+  .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--ink); }
+  .search kbd { padding: 0 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+</style>
+
+<script>
+  const input = document.getElementById('search') as HTMLInputElement;
+  const apply = () => {
+    const q = input.value.trim().toLowerCase();
+    let visible = 0;
+    document.querySelectorAll<HTMLElement>('.card[data-title]').forEach(card => {
+      const show = card.dataset.title!.includes(q);
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    document.dispatchEvent(new CustomEvent('rgb:filter', { detail: { query: q, visible } }));
+  };
+  input.addEventListener('input', apply);
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { input.value = q; apply(); }
+  addEventListener('keydown', e => {
+    if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName || '')) { e.preventDefault(); input.focus(); }
+  });
+</script>

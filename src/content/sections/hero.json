@@ -1,0 +1,25 @@
+{
+  "name": "Hero sections",
+  "description": "Opening screens that win attention in the first second.",
+  "order": 10,
+  "seo": {
+    "title": "Hero sections animations | RGBLibrary",
+    "description": "14 free hero sections animations to copy. Opening screens that win attention in the first second."
+  },
+  "items": [
+    ["Headline rise", "rise"],
+    ["Floating product", "float"],
+    ["Shimmer banner", "shimmer"],
+    ["Zoom opener", "zoom"],
+    ["Aurora hero", "aurora"],
+    ["Grid floor hero", "gridfloor"],
+    ["Circle reveal hero", "circle"],
+    ["Blur-in headline", "blurin"],
+    ["Marker headline", "marker"],
+    ["Gradient headline", "flow"],
+    ["Orbiting badges", "orbit"],
+    ["Phone hero", "phone"],
+    ["Particle hero", "particles"],
+    ["Curtain intro", "curtain"]
+  ]
+}

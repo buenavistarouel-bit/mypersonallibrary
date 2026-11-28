@@ -1,0 +1,25 @@
+{
+  "name": "3D particles",
+  "description": "Points and swarms in motion.",
+  "order": 210,
+  "seo": {
+    "title": "3D particles animations | RGBLibrary",
+    "description": "14 free 3d particles animations to copy. Points and swarms in motion."
+  },
+  "items": [
+    ["Orbit swarm", "orbit"],
+    ["Dot field", "dots"],
+    ["Blob cloud", "blob"],
+    ["Rising particles", "particles"],
+    ["Ripple field", "ripple"],
+    ["Ray burst", "sun"],
+    ["Like sparks", "like"],
+    ["Globe points", "globe"],
+    ["Grid field", "gridfloor"],
+    ["Aurora mist", "aurora"],
+    ["Equalizer dots", "eq"],
+    ["Wave field", "waves"],
+    ["Stripe flow", "stripes"],
+    ["Heart pulse", "heart"]
+  ]
+}

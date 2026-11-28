@@ -1,0 +1,25 @@
+{
+  "name": "Tables and boards",
+  "description": "Views for working data.",
+  "order": 410,
+  "seo": {
+    "title": "Tables and boards animations | RGBLibrary",
+    "description": "14 free tables and boards animations to copy. Views for working data."
+  },
+  "items": [
+    ["Table loading", "skeleton"],
+    ["Board card flip", "flip"],
+    ["Re-sort chart", "chart"],
+    ["Rows stagger", "table"],
+    ["Kanban move", "kanban"],
+    ["Bulk checkbox", "checkbox"],
+    ["Filter dropdown", "dropdown"],
+    ["Calendar steps", "stepper"],
+    ["Map list pin", "pin"],
+    ["Timeline line", "line"],
+    ["Detail drawer", "drawer"],
+    ["Saved toast", "toast"],
+    ["Row highlight", "marker"],
+    ["Progress cells", "bar"]
+  ]
+}

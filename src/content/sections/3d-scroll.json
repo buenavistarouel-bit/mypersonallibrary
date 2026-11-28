@@ -1,0 +1,25 @@
+{
+  "name": "3D scroll scenes",
+  "description": "Camera moves tied to the scrollbar.",
+  "order": 240,
+  "seo": {
+    "title": "3D scroll scenes animations | RGBLibrary",
+    "description": "14 free 3d scroll scenes animations to copy. Camera moves tied to the scrollbar."
+  },
+  "items": [
+    ["Zoom flythrough", "zoom"],
+    ["Cube turn", "cube"],
+    ["Layer rise", "rise"],
+    ["Grid flight", "gridfloor"],
+    ["Globe zoom", "globe"],
+    ["Pin drop", "pin"],
+    ["Curtain scene", "curtain"],
+    ["Circle portal", "circle"],
+    ["Deck spread", "deck"],
+    ["Line path", "line"],
+    ["Particle assemble", "particles"],
+    ["Aurora shift", "aurora"],
+    ["Phone turn", "phone"],
+    ["Liquid level", "liquid"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Drag and throw",
+  "description": "Sliders and decks with momentum.",
+  "order": 290,
+  "seo": {
+    "title": "Drag and throw animations | RGBLibrary",
+    "description": "14 free drag and throw animations to copy. Sliders and decks with momentum."
+  },
+  "items": [
+    ["Wobble card", "wobble"],
+    ["Tilt deck", "tilt"],
+    ["Slide bar", "bar"],
+    ["Range slider", "slider"],
+    ["Kanban drag", "kanban"],
+    ["Card fan", "deck"],
+    ["Before and after handle", "beforeafter"],
+    ["Bottom sheet drag", "sheet"],
+    ["Swipe carousel", "carousel"],
+    ["Drawer pull", "drawer"],
+    ["Pull to refresh", "spin"],
+    ["Toggle drag", "toggle"],
+    ["Float throw", "float"],
+    ["Pin drag", "pin"]
+  ]
+}

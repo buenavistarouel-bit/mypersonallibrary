@@ -1,0 +1,25 @@
+{
+  "name": "Shaders and gradients",
+  "description": "Flowing color surfaces.",
+  "order": 220,
+  "seo": {
+    "title": "Shaders and gradients animations | RGBLibrary",
+    "description": "14 free shaders and gradients animations to copy. Flowing color surfaces."
+  },
+  "items": [
+    ["Gradient flow", "slidebg"],
+    ["Blob morph", "blob"],
+    ["Light sweep", "shimmer"],
+    ["Aurora curtains", "aurora"],
+    ["Liquid fill", "liquid"],
+    ["Wave lines", "waves"],
+    ["Spotlight", "spotlight"],
+    ["Stripe shader", "stripes"],
+    ["Ripple surface", "ripple"],
+    ["Conic border", "gborder"],
+    ["Grid horizon", "gridfloor"],
+    ["Morph shape", "morph"],
+    ["Gradient text", "flow"],
+    ["Ray spin", "sun"]
+  ]
+}

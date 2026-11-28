@@ -1,0 +1,25 @@
+{
+  "name": "Testimonials",
+  "description": "Customer quotes and reviews.",
+  "order": 90,
+  "seo": {
+    "title": "Testimonials animations | RGBLibrary",
+    "description": "14 free testimonials animations to copy. Customer quotes and reviews."
+  },
+  "items": [
+    ["Quote rise", "rise"],
+    ["Floating review", "float"],
+    ["Quote typewriter", "type"],
+    ["Quote carousel", "carousel"],
+    ["Avatar row", "avatars"],
+    ["Star bar", "stars"],
+    ["Review chat", "chat"],
+    ["Marquee wall", "marquee"],
+    ["Card fan", "deck"],
+    ["Flip quote", "flip"],
+    ["Spotlight quote", "spotlight"],
+    ["Blur-in quote", "blurin"],
+    ["Lift card", "lift"],
+    ["Glow card", "gborder"]
+  ]
+}

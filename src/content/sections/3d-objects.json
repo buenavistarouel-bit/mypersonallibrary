@@ -1,0 +1,25 @@
+{
+  "name": "3D objects",
+  "description": "Turning forms and product shots.",
+  "order": 200,
+  "seo": {
+    "title": "3D objects animations | RGBLibrary",
+    "description": "14 free 3d objects animations to copy. Turning forms and product shots."
+  },
+  "items": [
+    ["Turning cube", "cube"],
+    ["Tilted card", "tilt"],
+    ["Flip object", "flip"],
+    ["Spinning globe", "globe"],
+    ["Morph solid", "morph"],
+    ["Floating phone", "phone"],
+    ["Card fan", "deck"],
+    ["Orbit ring", "orbit"],
+    ["Liquid sphere", "liquid"],
+    ["Donut chart", "donut"],
+    ["Blob form", "blob"],
+    ["Floating product", "float"],
+    ["Glow frame", "gborder"],
+    ["Bar chart block", "chart"]
+  ]
+}

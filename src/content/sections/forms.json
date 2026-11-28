@@ -1,0 +1,25 @@
+{
+  "name": "Forms and inputs",
+  "description": "Fields, switches and submit states.",
+  "order": 130,
+  "seo": {
+    "title": "Forms and inputs animations | RGBLibrary",
+    "description": "14 free forms and inputs animations to copy. Fields, switches and submit states."
+  },
+  "items": [
+    ["Settings switch", "toggle"],
+    ["Submit loading", "spin"],
+    ["Step progress", "bar"],
+    ["Code input", "otp"],
+    ["Password strength", "strength"],
+    ["Checkbox draw", "checkbox"],
+    ["Range slider", "slider"],
+    ["Multi-step dots", "stepper"],
+    ["Success check", "check"],
+    ["Login card", "login"],
+    ["Field loading", "skeleton"],
+    ["Dropdown select", "dropdown"],
+    ["Tooltip hint", "tooltip"],
+    ["Error wobble", "wobble"]
+  ]
+}

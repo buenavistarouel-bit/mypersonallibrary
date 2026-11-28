@@ -1,0 +1,25 @@
+{
+  "name": "Text and typography",
+  "description": "Headlines and words in motion.",
+  "order": 40,
+  "seo": {
+    "title": "Text and typography animations | RGBLibrary",
+    "description": "14 free text and typography animations to copy. Headlines and words in motion."
+  },
+  "items": [
+    ["Typewriter", "type"],
+    ["Gradient flow", "flow"],
+    ["Word ticker", "marquee"],
+    ["Letter wave", "lwave"],
+    ["Blur in", "blurin"],
+    ["Marker sweep", "marker"],
+    ["Underline draw", "underline"],
+    ["Headline rise", "rise"],
+    ["Count-up number", "count"],
+    ["Chat lines", "chat"],
+    ["Shine text", "shimmer"],
+    ["Spotlight text", "spotlight"],
+    ["Wobble word", "wobble"],
+    ["Zoom word", "zoom"]
+  ]
+}

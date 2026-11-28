@@ -1,0 +1,25 @@
+{
+  "name": "Inbox and chat",
+  "description": "Email, messages and threads.",
+  "order": 420,
+  "seo": {
+    "title": "Inbox and chat animations | RGBLibrary",
+    "description": "14 free inbox and chat animations to copy. Email, messages and threads."
+  },
+  "items": [
+    ["Typing dots", "dots"],
+    ["New message toast", "toast"],
+    ["Compose typewriter", "type"],
+    ["Chat thread", "chat"],
+    ["Notification bell", "bell"],
+    ["Avatar presence", "avatars"],
+    ["Voice bars", "eq"],
+    ["Send ripple", "ripple"],
+    ["Read check", "check"],
+    ["Reaction burst", "like"],
+    ["Inbox skeleton", "skeleton"],
+    ["Thread drawer", "drawer"],
+    ["Call pulse", "pulse"],
+    ["Emoji wobble", "wobble"]
+  ]
+}

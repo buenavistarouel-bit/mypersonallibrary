@@ -1,0 +1,25 @@
+{
+  "name": "Navigation",
+  "description": "Menus, headers and tab bars that guide visitors.",
+  "order": 20,
+  "seo": {
+    "title": "Navigation animations | RGBLibrary",
+    "description": "14 free navigation animations to copy. Menus, headers and tab bars that guide visitors."
+  },
+  "items": [
+    ["Sliding tab pill", "tabbar"],
+    ["Folding side menu", "sidebar"],
+    ["Menu dropdown", "dropdown"],
+    ["Burger to close", "burger"],
+    ["Right drawer", "drawer"],
+    ["Link underline", "underline"],
+    ["Notification bell", "bell"],
+    ["Active pulse link", "pulse"],
+    ["Tooltip hint", "tooltip"],
+    ["Step breadcrumb", "stepper"],
+    ["Search shimmer", "shimmer"],
+    ["Bottom sheet menu", "sheet"],
+    ["Scroll progress nav", "bar"],
+    ["Spinning brand cube", "cube"]
+  ]
+}

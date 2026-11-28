@@ -1,0 +1,25 @@
+{
+  "name": "Buttons and CTAs",
+  "description": "Hover, press and success states.",
+  "order": 50,
+  "seo": {
+    "title": "Buttons and CTAs animations | RGBLibrary",
+    "description": "14 free buttons and ctas animations to copy. Hover, press and success states."
+  },
+  "items": [
+    ["Pulse CTA", "pulse"],
+    ["Wobble button", "wobble"],
+    ["Gradient slide", "slidebg"],
+    ["Ripple tap", "ripple"],
+    ["Like burst", "like"],
+    ["Glowing border", "gborder"],
+    ["Success check", "check"],
+    ["Loading button", "spin"],
+    ["Hamburger toggle", "burger"],
+    ["Bell nudge", "bell"],
+    ["Tooltip on hover", "tooltip"],
+    ["Underline link", "underline"],
+    ["Lift button", "lift"],
+    ["Morph button", "morph"]
+  ]
+}

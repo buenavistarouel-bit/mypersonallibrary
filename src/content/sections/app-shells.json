@@ -1,0 +1,25 @@
+{
+  "name": "App shells",
+  "description": "The frame around every app screen.",
+  "order": 310,
+  "seo": {
+    "title": "App shells animations | RGBLibrary",
+    "description": "14 free app shells animations to copy. The frame around every app screen."
+  },
+  "items": [
+    ["Sidebar shell", "sidebar"],
+    ["Tab shell", "tabbar"],
+    ["Loading shell", "skeleton"],
+    ["Drawer shell", "drawer"],
+    ["Dashboard shell", "dashboard"],
+    ["Menu dropdown", "dropdown"],
+    ["Burger shell", "burger"],
+    ["Table shell", "table"],
+    ["Modal shell", "modal"],
+    ["Notification shell", "bell"],
+    ["Search shell", "shimmer"],
+    ["Step shell", "stepper"],
+    ["Sheet shell", "sheet"],
+    ["Split view", "beforeafter"]
+  ]
+}

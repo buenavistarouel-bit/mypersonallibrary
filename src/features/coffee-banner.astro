@@ -1,0 +1,29 @@
+---
+// Feature: "buy a coffee" banner at the top of the page. Its button sends 'rgb:open-tip' (the tip dialog listens).
+---
+<aside class="coffee" aria-label="Support the library">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg>
+  <p class="coffee-text"><b>If this library helps you, buy Rouel a coffee.</b> <span>Every animation and screen here is free to copy.</span></p>
+  <button class="coffee-btn" id="coffee-open" type="button" aria-haspopup="dialog"><svg class="cup-steam" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="w w1" d="M6.5 5c-.8-.9.8-1.7 0-3"/><path class="w w2" d="M10.5 5c-.8-.9.8-1.7 0-3"/><path class="w w3" d="M14.5 5c-.8-.9.8-1.7 0-3"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span>Buy a coffee</span></button>
+</aside>
+
+<style is:global>
+  .coffee { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; padding: 14px 18px; border-radius: 16px; color: #fff; background: linear-gradient(90deg, var(--blue), var(--deep)); }
+  .coffee-text { flex: 1; }
+  .coffee-text span { opacity: .85; }
+  .coffee-btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 999px; background: #fff; color: var(--deep); font-weight: 600; white-space: nowrap; transition: .2s; }
+  .coffee-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(15,30,61,.25); }
+  .cup-steam .w { animation: steam 1.6s ease-in-out infinite; }
+  .cup-steam .w2 { animation-delay: .2s; }
+  .cup-steam .w3 { animation-delay: .4s; }
+  @keyframes steam { 0%, 100% { opacity: .2; transform: translateY(1px); } 50% { opacity: 1; transform: translateY(-1px); } }
+  @media (max-width: 600px) {
+    .coffee { flex-wrap: wrap; margin-bottom: 20px; }
+    .coffee-text { flex-basis: calc(100% - 40px); }
+    .coffee-btn { width: 100%; justify-content: center; min-height: 44px; }
+  }
+</style>
+
+<script>
+  document.getElementById('coffee-open')!.addEventListener('click', () => document.dispatchEvent(new CustomEvent('rgb:open-tip')));
+</script>

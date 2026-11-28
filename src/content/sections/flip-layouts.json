@@ -1,0 +1,25 @@
+{
+  "name": "Flip layouts",
+  "description": "Layouts that glide when they change.",
+  "order": 280,
+  "seo": {
+    "title": "Flip layouts animations | RGBLibrary",
+    "description": "14 free flip layouts animations to copy. Layouts that glide when they change."
+  },
+  "items": [
+    ["Card flip", "flip"],
+    ["Chart re-sort", "chart"],
+    ["Tab pill", "tabbar"],
+    ["Kanban move", "kanban"],
+    ["Table re-stack", "table"],
+    ["Deck shuffle", "deck"],
+    ["Carousel shift", "carousel"],
+    ["Expand dialog", "modal"],
+    ["Drawer slide", "drawer"],
+    ["Sheet expand", "sheet"],
+    ["Sidebar fold", "sidebar"],
+    ["Dropdown grow", "dropdown"],
+    ["Stepper move", "stepper"],
+    ["Morph tile", "morph"]
+  ]
+}

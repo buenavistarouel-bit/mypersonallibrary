@@ -1,0 +1,25 @@
+{
+  "name": "Text with GSAP",
+  "description": "Timed headline effects.",
+  "order": 260,
+  "seo": {
+    "title": "Text with GSAP animations | RGBLibrary",
+    "description": "14 free text with gsap animations to copy. Timed headline effects."
+  },
+  "items": [
+    ["Type with caret", "type"],
+    ["Gradient words", "flow"],
+    ["Word ticker", "marquee"],
+    ["Letter wave", "lwave"],
+    ["Blur reveal", "blurin"],
+    ["Highlighter", "marker"],
+    ["Underline sweep", "underline"],
+    ["Counter headline", "count"],
+    ["Shine words", "shimmer"],
+    ["Spotlight words", "spotlight"],
+    ["Chat text", "chat"],
+    ["Rise lines", "rise"],
+    ["Zoom word", "zoom"],
+    ["Wobble word", "wobble"]
+  ]
+}

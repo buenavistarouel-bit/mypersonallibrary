@@ -1,0 +1,25 @@
+{
+  "name": "Backgrounds",
+  "description": "Ambient motion behind the content.",
+  "order": 170,
+  "seo": {
+    "title": "Backgrounds animations | RGBLibrary",
+    "description": "14 free backgrounds animations to copy. Ambient motion behind the content."
+  },
+  "items": [
+    ["Morphing blob", "blob"],
+    ["Orbit dots", "orbit"],
+    ["Gradient sweep", "slidebg"],
+    ["Aurora", "aurora"],
+    ["Moving grid floor", "gridfloor"],
+    ["Particle drift", "particles"],
+    ["Moving stripes", "stripes"],
+    ["Wave lines", "waves"],
+    ["Ripples", "ripple"],
+    ["Spotlight", "spotlight"],
+    ["Rotating rays", "sun"],
+    ["Globe lines", "globe"],
+    ["Liquid bubble", "liquid"],
+    ["Morph tile", "morph"]
+  ]
+}

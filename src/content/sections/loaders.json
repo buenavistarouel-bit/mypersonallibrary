@@ -1,0 +1,25 @@
+{
+  "name": "Loaders and skeletons",
+  "description": "What people see while they wait.",
+  "order": 150,
+  "seo": {
+    "title": "Loaders and skeletons animations | RGBLibrary",
+    "description": "14 free loaders and skeletons animations to copy. What people see while they wait."
+  },
+  "items": [
+    ["Ring spinner", "spin"],
+    ["Bouncing dots", "dots"],
+    ["Skeleton lines", "skeleton"],
+    ["Equalizer", "eq"],
+    ["Liquid fill", "liquid"],
+    ["Progress bar", "bar"],
+    ["Ring progress", "ring"],
+    ["Morphing shape", "morph"],
+    ["Orbit loader", "orbit"],
+    ["Ripple loader", "ripple"],
+    ["Logo cube", "cube"],
+    ["Step checklist", "stepper"],
+    ["Letter wave loader", "lwave"],
+    ["Heartbeat", "heart"]
+  ]
+}

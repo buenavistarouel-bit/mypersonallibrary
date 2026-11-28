@@ -1,0 +1,25 @@
+{
+  "name": "Commerce",
+  "description": "Product, cart and checkout screens.",
+  "order": 400,
+  "seo": {
+    "title": "Commerce animations | RGBLibrary",
+    "description": "14 free commerce animations to copy. Product, cart and checkout screens."
+  },
+  "items": [
+    ["Add to cart pulse", "pulse"],
+    ["Product float", "float"],
+    ["Cart toast", "toast"],
+    ["Wishlist heart", "like"],
+    ["Product carousel", "carousel"],
+    ["Price count", "count"],
+    ["Order stepper", "stepper"],
+    ["Delivery pin", "pin"],
+    ["Checkout check", "check"],
+    ["Size dropdown", "dropdown"],
+    ["Promo glow", "gborder"],
+    ["Product flip", "flip"],
+    ["Stock bar", "bar"],
+    ["Scan to pay", "scan"]
+  ]
+}

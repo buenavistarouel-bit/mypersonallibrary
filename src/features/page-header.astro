@@ -1,0 +1,20 @@
+---
+// Feature: header for this section (icon, name, card count, description). The h1 is the page's main heading for SEO.
+import { SITE, type Section } from '../lib/site';
+interface Props { section: Section }
+const { section } = Astro.props;
+---
+<div class="ph-title">
+  <span class="ph-icon" aria-hidden="true">{section.name[0].toUpperCase()}</span>
+  <div>
+    <h1><span class="sr-only">{SITE.name} Motion Library: </span>{section.name} <span class="ph-count">({section.items.length})</span></h1>
+    <p class="ph-blurb">{section.description}</p>
+  </div>
+</div>
+
+<style is:global>
+  .ph-title { display: flex; gap: 14px; align-items: center; }
+  .ph-icon { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; border-radius: 14px; color: #fff; font-weight: 700; background: linear-gradient(135deg, var(--blue), var(--deep)); }
+  .ph-count, .ph-blurb { color: var(--muted); }
+  .ph-count { font-weight: 500; }
+</style>

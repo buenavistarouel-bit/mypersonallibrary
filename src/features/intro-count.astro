@@ -1,0 +1,12 @@
+---
+// Feature: "686 live animations and app screens to copy." line under the header.
+import { totalCards, type Section } from '../lib/site';
+interface Props { sections: Section[] }
+const { sections } = Astro.props;
+---
+<p class="intro"><b>{totalCards(sections)}</b> live animations and app screens to copy.</p>
+
+<style is:global>
+  .intro { margin: 16px 0 24px; color: var(--muted); }
+  .intro b { color: var(--ink); }
+</style>

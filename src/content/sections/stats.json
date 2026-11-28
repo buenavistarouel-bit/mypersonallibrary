@@ -1,0 +1,25 @@
+{
+  "name": "Stats and numbers",
+  "description": "Charts and counters that make numbers land.",
+  "order": 110,
+  "seo": {
+    "title": "Stats and numbers animations | RGBLibrary",
+    "description": "14 free stats and numbers animations to copy. Charts and counters that make numbers land."
+  },
+  "items": [
+    ["Bar chart", "chart"],
+    ["Ring progress", "ring"],
+    ["Progress bar", "bar"],
+    ["Line draw", "line"],
+    ["Donut split", "donut"],
+    ["Count-up", "count"],
+    ["Live equalizer", "eq"],
+    ["Liquid gauge", "liquid"],
+    ["KPI cards", "dashboard"],
+    ["Star average", "stars"],
+    ["Rows fill", "table"],
+    ["Wave trend", "waves"],
+    ["Pulse metric", "pulse"],
+    ["Orbit metric", "orbit"]
+  ]
+}

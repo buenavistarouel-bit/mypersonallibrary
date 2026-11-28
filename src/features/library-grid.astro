@@ -1,0 +1,58 @@
+---
+// Feature: the card grid, rendered as static HTML. Each card plays its animation and has Copy prompt / Copy code.
+// Clicking a card sends 'rgb:open' with the card (the viewer listens).
+import type { Item } from '../lib/anim-helpers';
+import { animations } from '../lib/animations';
+interface Props { items: Item[] }
+const { items } = Astro.props;
+---
+<div id="library" class="library">
+  {items.map(it => (
+    <article class="card" data-title={it.title.toLowerCase()} data-item={JSON.stringify(it)} tabindex="0" aria-label={`Open ${it.title}`}>
+      <div class="stage">
+        <span class="tag">Preview</span>
+        <div class="rgb-p" style={`--a:${it.a};--b:${it.b};--k:${it.k}`} data-anim={it.anim} data-init={animations[it.anim].init ? '' : undefined} set:html={animations[it.anim].html} />
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">{it.title}</h2>
+        <p>{it.desc}</p>
+        <div class="badges">{it.tags.map(t => <span>{t}</span>)}</div>
+        <div class="ml-actions">
+          <button type="button" class="ml-btn ml-btn-soft" data-copy="prompt"><span>Copy prompt</span></button>
+          <button type="button" class="ml-btn ml-btn-solid" data-copy="code"><span>Copy code</span></button>
+        </div>
+      </div>
+    </article>
+  ))}
+</div>
+
+<style is:global>
+  .library { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 24px; }
+  .card { overflow: hidden; cursor: pointer; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); transition: transform .25s, box-shadow .25s; }
+  .card[hidden] { display: none; }
+  @media (hover: hover) { .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); } }
+  .stage { position: relative; height: 200px; display: grid; place-items: center; overflow: hidden; background: var(--stage); }
+  .stage .tag { position: absolute; top: 10px; left: 10px; padding: 0 10px; border-radius: 999px; background: rgba(255,255,255,.85); color: #1e40af; font-weight: 500; }
+  .card-body { padding: 16px; }
+  .card-title { font-size: 16px; }
+  .card-body p { margin: 2px 0 10px; color: var(--muted); }
+  @media (max-width: 600px) { .library { gap: 16px; } .card .ml-btn { min-height: 44px; } }
+</style>
+
+<script>
+  import { copy, textFor, mountInits } from '../lib/client';
+  const grid = document.getElementById('library')!;
+  mountInits(grid);
+  const open = (card: Element) => document.dispatchEvent(new CustomEvent('rgb:open', { detail: card }));
+  grid.addEventListener('click', e => {
+    const card = (e.target as Element).closest('.card');
+    if (!card) return;
+    const btn = (e.target as Element).closest<HTMLElement>('[data-copy]');
+    if (btn) copy(btn, textFor(btn.dataset.copy!, card));
+    else open(card);
+  });
+  grid.addEventListener('keydown', e => {
+    const el = e.target as HTMLElement;
+    if (e.key === 'Enter' && el.classList.contains('card')) open(el);
+  });
+</script>

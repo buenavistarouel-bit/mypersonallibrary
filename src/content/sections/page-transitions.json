@@ -1,0 +1,25 @@
+{
+  "name": "Page transitions",
+  "description": "Moving from one view to the next.",
+  "order": 160,
+  "seo": {
+    "title": "Page transitions animations | RGBLibrary",
+    "description": "14 free page transitions animations to copy. Moving from one view to the next."
+  },
+  "items": [
+    ["Zoom through", "zoom"],
+    ["Rise in", "rise"],
+    ["Flip view", "flip"],
+    ["Curtain wipe", "curtain"],
+    ["Circle reveal", "circle"],
+    ["Blur through", "blurin"],
+    ["Slide push", "carousel"],
+    ["Stagger rows", "table"],
+    ["Sheet push", "sheet"],
+    ["Drawer push", "drawer"],
+    ["Before and after wipe", "beforeafter"],
+    ["Stripes wipe", "stripes"],
+    ["Modal pop", "modal"],
+    ["Fade dashboard", "dashboard"]
+  ]
+}

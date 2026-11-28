@@ -1,0 +1,19 @@
+---
+// Feature: logo and site name at the top of the sidebar.
+import { SITE } from '../lib/site';
+import { ph } from '../lib/anim-helpers';
+---
+<a class="brand" href="/" aria-label={`${SITE.name} Motion Library home`}>
+  <img class="brand-mark" src={ph(64, 64, 'RGB')} alt="" width="36" height="36">
+  <span class="brand-text"><span><span class="wm-a">RGB</span><span class="wm-b">Library</span></span><span class="brand-sub">Motion Library</span></span>
+</a>
+
+<style is:global>
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 10px; }
+  .brand-text { display: grid; line-height: 1.2; }
+  .wm-a, .wm-b { font-weight: 700; }
+  .wm-b { background: linear-gradient(90deg, var(--blue), var(--deep)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  [data-theme="dark"] .wm-b { background-image: linear-gradient(90deg, #93c5fd, var(--blue)); }
+  .brand-sub { color: var(--muted); }
+</style>

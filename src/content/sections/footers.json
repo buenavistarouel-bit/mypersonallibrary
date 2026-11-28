@@ -1,0 +1,25 @@
+{
+  "name": "Footers",
+  "description": "The last thing on the page.",
+  "order": 190,
+  "seo": {
+    "title": "Footers animations | RGBLibrary",
+    "description": "14 free footers animations to copy. The last thing on the page."
+  },
+  "items": [
+    ["Marquee band", "marquee"],
+    ["Back-to-top float", "float"],
+    ["Link wobble", "wobble"],
+    ["Newsletter check", "check"],
+    ["Link underline", "underline"],
+    ["Social bell", "bell"],
+    ["Globe footer", "globe"],
+    ["Map pin", "pin"],
+    ["App QR scan", "scan"],
+    ["Status pulse", "pulse"],
+    ["Wave footer", "waves"],
+    ["Curtain reveal", "curtain"],
+    ["Team avatars", "avatars"],
+    ["Language dropdown", "dropdown"]
+  ]
+}

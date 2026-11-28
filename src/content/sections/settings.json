@@ -1,0 +1,25 @@
+{
+  "name": "Settings and account",
+  "description": "Profile, billing and account pages.",
+  "order": 340,
+  "seo": {
+    "title": "Settings and account animations | RGBLibrary",
+    "description": "14 free settings and account animations to copy. Profile, billing and account pages."
+  },
+  "items": [
+    ["Toggle list", "toggle"],
+    ["Saved toast", "toast"],
+    ["Usage ring", "ring"],
+    ["Plan slider", "slider"],
+    ["Password strength", "strength"],
+    ["Two-factor code", "otp"],
+    ["Notifications bell", "bell"],
+    ["Team avatars", "avatars"],
+    ["Theme morph", "morph"],
+    ["Danger wobble", "wobble"],
+    ["Audit rows", "table"],
+    ["Billing chart", "chart"],
+    ["Profile checkbox", "checkbox"],
+    ["Settings sidebar", "sidebar"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Pricing",
+  "description": "Plans, toggles and price cards.",
+  "order": 100,
+  "seo": {
+    "title": "Pricing animations | RGBLibrary",
+    "description": "14 free pricing animations to copy. Plans, toggles and price cards."
+  },
+  "items": [
+    ["Billing toggle", "toggle"],
+    ["Featured plan lift", "lift"],
+    ["Plan shine", "shimmer"],
+    ["Glow plan", "gborder"],
+    ["Seat slider", "slider"],
+    ["Usage ring", "ring"],
+    ["Savings pulse", "pulse"],
+    ["Feature checks", "check"],
+    ["Plan flip", "flip"],
+    ["Tier stepper", "stepper"],
+    ["Price count-up", "count"],
+    ["Plan dropdown", "dropdown"],
+    ["Compare table", "table"],
+    ["Usage bar", "bar"]
+  ]
+}

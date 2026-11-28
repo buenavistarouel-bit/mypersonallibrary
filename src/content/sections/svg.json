@@ -1,0 +1,25 @@
+{
+  "name": "SVG motion",
+  "description": "Lines and shapes that draw and morph.",
+  "order": 270,
+  "seo": {
+    "title": "SVG motion animations | RGBLibrary",
+    "description": "14 free svg motion animations to copy. Lines and shapes that draw and morph."
+  },
+  "items": [
+    ["Ring draw", "ring"],
+    ["Shape morph", "blob"],
+    ["Orbit icons", "orbit"],
+    ["Success check", "check"],
+    ["Line chart draw", "line"],
+    ["Donut draw", "donut"],
+    ["Wave path", "waves"],
+    ["Bell icon", "bell"],
+    ["Heartbeat", "heart"],
+    ["Like burst", "like"],
+    ["Checkbox tick", "checkbox"],
+    ["Pin drop", "pin"],
+    ["Globe lines", "globe"],
+    ["Ray icon", "sun"]
+  ]
+}

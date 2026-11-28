@@ -1,0 +1,25 @@
+{
+  "name": "Onboarding",
+  "description": "First-run setup flows.",
+  "order": 330,
+  "seo": {
+    "title": "Onboarding animations | RGBLibrary",
+    "description": "14 free onboarding animations to copy. First-run setup flows."
+  },
+  "items": [
+    ["Step progress", "bar"],
+    ["Welcome float", "float"],
+    ["Checklist ring", "ring"],
+    ["Setup stepper", "stepper"],
+    ["Goal checkboxes", "checkbox"],
+    ["Plan toggle", "toggle"],
+    ["Team avatars", "avatars"],
+    ["Tour tooltip", "tooltip"],
+    ["Import loader", "spin"],
+    ["Done check", "check"],
+    ["Welcome typewriter", "type"],
+    ["Intro carousel", "carousel"],
+    ["Workspace dashboard", "dashboard"],
+    ["Preference slider", "slider"]
+  ]
+}

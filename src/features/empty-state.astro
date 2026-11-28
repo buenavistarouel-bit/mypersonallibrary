@@ -1,0 +1,42 @@
+---
+// Feature: "No matches in <section>" with links to other sections that do match the search. Listens for 'rgb:filter'.
+import type { Section } from '../lib/site';
+interface Props { section: Section; sections: Section[] }
+const { section, sections } = Astro.props;
+// Small index of card titles in the other sections, used to suggest where a search does match.
+const index = sections.filter(s => s.id !== section.id).map(s => ({ name: s.name, path: s.path, titles: s.items.map(([t]) => t.toLowerCase()) }));
+---
+<div id="empty" class="empty" hidden>
+  <p class="empty-title">No matches in {section.name}</p>
+  <div class="empty-jumps" id="empty-jumps"></div>
+</div>
+<script type="application/json" id="rgb-search-index" set:html={JSON.stringify(index).replace(/</g, '\\u003c')}></script>
+
+<style is:global>
+  .empty { padding: 40px; text-align: center; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+  .empty-title { margin-bottom: 12px; font-weight: 600; }
+  .empty-jumps { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .empty-jumps a { padding: 6px 14px; border-radius: 999px; background: var(--soft); }
+  .empty-jumps a:hover { background: var(--blue); color: #fff; }
+</style>
+
+<script>
+  type Entry = { name: string; path: string; titles: string[] };
+  const box = document.getElementById('empty')!, jumps = document.getElementById('empty-jumps')!;
+  let index: Entry[] | undefined;
+  document.addEventListener('rgb:filter', e => {
+    const { query, visible } = (e as CustomEvent<{ query: string; visible: number }>).detail;
+    box.hidden = visible > 0;
+    if (visible > 0) return;
+    index ??= JSON.parse(document.getElementById('rgb-search-index')!.textContent!) as Entry[];
+    jumps.innerHTML = '';
+    index.map(s => [s, s.titles.filter(t => t.includes(query)).length] as const)
+      .filter(([, n]) => n).slice(0, 6)
+      .forEach(([s, n]) => {
+        const a = document.createElement('a');
+        a.href = `${s.path}?q=${encodeURIComponent(query)}`;
+        a.textContent = `${s.name} (${n})`;
+        jumps.appendChild(a);
+      });
+  });
+</script>

@@ -1,0 +1,25 @@
+{
+  "name": "Mobile apps",
+  "description": "Phone app screens in motion.",
+  "order": 450,
+  "seo": {
+    "title": "Mobile apps animations | RGBLibrary",
+    "description": "14 free mobile apps animations to copy. Phone app screens in motion."
+  },
+  "items": [
+    ["Phone float", "phone"],
+    ["Phone tab bar", "tabbar"],
+    ["Phone loader", "spin"],
+    ["Bottom sheet", "sheet"],
+    ["Activity ring", "ring"],
+    ["Wallet count", "count"],
+    ["Chat screen", "chat"],
+    ["Map pin", "pin"],
+    ["Music bars", "eq"],
+    ["QR scanner", "scan"],
+    ["Weather sun", "sun"],
+    ["Habit checks", "checkbox"],
+    ["Photo carousel", "carousel"],
+    ["Login code", "otp"]
+  ]
+}

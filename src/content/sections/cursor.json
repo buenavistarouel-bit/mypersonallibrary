@@ -1,0 +1,25 @@
+{
+  "name": "Cursor and pointer",
+  "description": "Effects that follow the mouse.",
+  "order": 180,
+  "seo": {
+    "title": "Cursor and pointer animations | RGBLibrary",
+    "description": "14 free cursor and pointer animations to copy. Effects that follow the mouse."
+  },
+  "items": [
+    ["Orbit follower", "orbit"],
+    ["Click ripple", "ripple"],
+    ["Spotlight reveal", "spotlight"],
+    ["Click pulse", "pulse"],
+    ["Like on click", "like"],
+    ["Hover tilt", "tilt"],
+    ["Hover lift", "lift"],
+    ["Tooltip follow", "tooltip"],
+    ["Shine on hover", "shimmer"],
+    ["Magnetic wobble", "wobble"],
+    ["Hover underline", "underline"],
+    ["Hover glow border", "gborder"],
+    ["Hover flip", "flip"],
+    ["Hover zoom", "zoom"]
+  ]
+}

@@ -1,0 +1,88 @@
+---
+// Page shell. Every feature is one file in src/features and one line below.
+// Remove a feature: delete its import and its tag here (and the file). Features never import each other.
+import '../styles/global.css';
+import type { Section } from '../lib/site';
+import type { Item } from '../lib/anim-helpers';
+
+import Brand from '../features/brand.astro';
+import Socials from '../features/socials.astro';
+import ThemeToggle from '../features/theme-toggle.astro';
+import Search from '../features/search.astro';
+import SectionNav from '../features/section-nav.astro';
+import SidebarStats from '../features/sidebar-stats.astro';
+import LegalLinks from '../features/legal-links.astro';
+import MobileMenu from '../features/mobile-menu.astro';
+import CoffeeBanner from '../features/coffee-banner.astro';
+import PageHeader from '../features/page-header.astro';
+import PauseButton from '../features/pause-button.astro';
+import IntroCount from '../features/intro-count.astro';
+import LibraryGrid from '../features/library-grid.astro';
+import EmptyState from '../features/empty-state.astro';
+import Viewer from '../features/viewer.astro';
+import TipDialog from '../features/tip-dialog.astro';
+
+interface Props { section: Section; sections: Section[]; items: Item[]; animCss: Record<string, string> }
+const { section, sections, items, animCss } = Astro.props;
+const canonical = Astro.site ? new URL(section.path, Astro.site).href : undefined;
+const json = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{section.seo.title}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="description" content={section.seo.description}>
+  {canonical && <link rel="canonical" href={canonical}>}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content={section.seo.title}>
+  <meta property="og:description" content={section.seo.description}>
+  <script is:inline>
+    /* Theme before first paint, so the page does not flash. Saved choice first, else the system setting. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('rgb-theme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <Fragment set:html={`<style>${Object.values(animCss).join('\n')}</style>`} />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the animations</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Website sections">
+      <Brand />
+      <div class="side-icons">
+        <Socials />
+        <ThemeToggle />
+      </div>
+      <Search />
+      <SectionNav sections={sections} current={section} />
+      <div class="side-bottom">
+        <SidebarStats sections={sections} />
+        <LegalLinks />
+      </div>
+    </aside>
+    <main class="main" id="main" tabindex="-1">
+      <MobileMenu />
+      <CoffeeBanner />
+      <div class="head-row">
+        <PageHeader section={section} />
+        <PauseButton />
+      </div>
+      <IntroCount sections={sections} />
+      <LibraryGrid items={items} />
+      <EmptyState section={section} sections={sections} />
+    </main>
+  </div>
+  <Viewer />
+  <TipDialog />
+  <div class="sr-only" id="rgb-status" role="status" aria-live="polite"></div>
+  <script type="application/json" id="rgb-anim-css" set:html={json(animCss)}></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+---
+// One static page per section: the first section is the home page (/), the rest are /<section-id>/.
+import Base from '../layouts/Base.astro';
+import { getSections, itemsOf } from '../lib/site';
+import { animations } from '../lib/animations';
+import { BASE_CSS } from '../lib/anim-helpers';
+
+export async function getStaticPaths() {
+  const sections = await getSections();
+  return sections.map((s, i) => ({ params: { section: i === 0 ? undefined : s.id }, props: { index: i } }));
+}
+
+const { index } = Astro.props;
+const sections = await getSections();
+const section = sections[index];
+const items = itemsOf(section, index);
+
+// Only the CSS of animations used on this page.
+const used = [...new Set(items.map(i => i.anim))];
+const animCss = Object.fromEntries([['_base', BASE_CSS], ...used.map(a => [a, animations[a].css])]);
+---
+<Base section={section} sections={sections} items={items} animCss={animCss} />

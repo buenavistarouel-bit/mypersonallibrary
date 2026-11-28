@@ -1,0 +1,15 @@
+---
+// Feature: total animations and sections, plus the free-use line, at the bottom of the sidebar.
+import { totalCards, type Section } from '../lib/site';
+interface Props { sections: Section[] }
+const { sections } = Astro.props;
+---
+<div class="side-foot">
+  <p><b>{totalCards(sections)}</b> animations in <b>{sections.length}</b> sections</p>
+  <p>Free for personal and commercial use</p>
+</div>
+
+<style is:global>
+  .side-foot { padding-top: 12px; border-top: 1px solid var(--line); }
+  .side-foot p { color: var(--muted); }
+</style>

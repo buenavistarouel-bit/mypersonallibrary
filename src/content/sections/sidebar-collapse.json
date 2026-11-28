@@ -1,0 +1,25 @@
+{
+  "name": "Sidebar collapse",
+  "description": "Sidebars that fold to rails and back.",
+  "order": 490,
+  "seo": {
+    "title": "Sidebar collapse animations | RGBLibrary",
+    "description": "14 free sidebar collapse animations to copy. Sidebars that fold to rails and back."
+  },
+  "items": [
+    ["Fold to rail", "sidebar"],
+    ["Elastic wobble", "wobble"],
+    ["Rail tabs", "tabbar"],
+    ["Slide drawer", "drawer"],
+    ["Burger collapse", "burger"],
+    ["Sheet collapse", "sheet"],
+    ["Rail tooltip", "tooltip"],
+    ["Dropdown fold", "dropdown"],
+    ["Curtain collapse", "curtain"],
+    ["Morph rail", "morph"],
+    ["Flip panel", "flip"],
+    ["Zoom panel", "zoom"],
+    ["Split resize", "beforeafter"],
+    ["Fade rows", "table"]
+  ]
+}

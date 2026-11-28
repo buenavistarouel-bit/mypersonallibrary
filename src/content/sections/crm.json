@@ -1,0 +1,25 @@
+{
+  "name": "CRM and sales",
+  "description": "Pipelines, contacts and deals.",
+  "order": 380,
+  "seo": {
+    "title": "CRM and sales animations | RGBLibrary",
+    "description": "14 free crm and sales animations to copy. Pipelines, contacts and deals."
+  },
+  "items": [
+    ["Deal chart", "chart"],
+    ["New lead toast", "toast"],
+    ["Quota ring", "ring"],
+    ["Pipeline board", "kanban"],
+    ["Contact avatars", "avatars"],
+    ["Call ripple", "ripple"],
+    ["Lead rows", "table"],
+    ["Stage stepper", "stepper"],
+    ["Revenue count", "count"],
+    ["Forecast line", "line"],
+    ["Inbox chat", "chat"],
+    ["Task checkbox", "checkbox"],
+    ["Reminder bell", "bell"],
+    ["Win burst", "like"]
+  ]
+}

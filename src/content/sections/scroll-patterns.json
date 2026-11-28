@@ -1,0 +1,25 @@
+{
+  "name": "Scroll patterns",
+  "description": "Effects that play as the page moves.",
+  "order": 30,
+  "seo": {
+    "title": "Scroll patterns animations | RGBLibrary",
+    "description": "14 free scroll patterns animations to copy. Effects that play as the page moves."
+  },
+  "items": [
+    ["Reveal on scroll", "rise"],
+    ["Zoom on scroll", "zoom"],
+    ["Reading progress", "bar"],
+    ["Line draws on scroll", "line"],
+    ["Circle wipe", "circle"],
+    ["Curtain section", "curtain"],
+    ["Stacked rows", "table"],
+    ["Highlight on scroll", "marker"],
+    ["Parallax float", "float"],
+    ["Rotate on scroll", "tilt"],
+    ["Wave divider", "waves"],
+    ["Counter on scroll", "count"],
+    ["Step tracker", "stepper"],
+    ["Blur reveal", "blurin"]
+  ]
+}

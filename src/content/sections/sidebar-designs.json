@@ -1,0 +1,25 @@
+{
+  "name": "Sidebar designs",
+  "description": "Desktop app sidebars and their states.",
+  "order": 480,
+  "seo": {
+    "title": "Sidebar designs animations | RGBLibrary",
+    "description": "14 free sidebar designs animations to copy. Desktop app sidebars and their states."
+  },
+  "items": [
+    ["Folding sidebar", "sidebar"],
+    ["Active item pulse", "pulse"],
+    ["Item shine", "shimmer"],
+    ["Nested dropdown", "dropdown"],
+    ["Unread bell", "bell"],
+    ["Search skeleton", "skeleton"],
+    ["Team avatars", "avatars"],
+    ["Setup checklist", "checkbox"],
+    ["Progress ring", "ring"],
+    ["Item underline", "underline"],
+    ["Hover tooltip", "tooltip"],
+    ["Item marker", "marker"],
+    ["Drawer panel", "drawer"],
+    ["Step list", "stepper"]
+  ]
+}

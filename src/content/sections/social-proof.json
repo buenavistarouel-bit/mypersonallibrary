@@ -1,0 +1,25 @@
+{
+  "name": "Logos and social proof",
+  "description": "Logo rows, ratings and trust marks.",
+  "order": 80,
+  "seo": {
+    "title": "Logos and social proof animations | RGBLibrary",
+    "description": "14 free logos and social proof animations to copy. Logo rows, ratings and trust marks."
+  },
+  "items": [
+    ["Logo marquee", "marquee"],
+    ["Star rating", "stars"],
+    ["Avatar stack", "avatars"],
+    ["Count-up customers", "count"],
+    ["Score ring", "ring"],
+    ["Rating pulse", "pulse"],
+    ["Review toast", "toast"],
+    ["Badge glow", "gborder"],
+    ["Trust check", "check"],
+    ["Growth line", "line"],
+    ["Bar comparison", "chart"],
+    ["Like burst", "like"],
+    ["Donut share", "donut"],
+    ["Floating badge", "float"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Mobile gestures",
+  "description": "Touch patterns phone apps run on.",
+  "order": 470,
+  "seo": {
+    "title": "Mobile gestures animations | RGBLibrary",
+    "description": "14 free mobile gestures animations to copy. Touch patterns phone apps run on."
+  },
+  "items": [
+    ["Swipe card", "tilt"],
+    ["Pull to refresh", "spin"],
+    ["Sheet rise", "rise"],
+    ["Swipe deck", "deck"],
+    ["Bottom sheet", "sheet"],
+    ["Pinch zoom", "zoom"],
+    ["Slide to pay", "slider"],
+    ["Long-press ripple", "ripple"],
+    ["Toggle swipe", "toggle"],
+    ["Swipe carousel", "carousel"],
+    ["Drag kanban", "kanban"],
+    ["Edge drawer", "drawer"],
+    ["Double-tap like", "like"],
+    ["Shake to undo", "wobble"]
+  ]
+}

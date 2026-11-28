@@ -1,0 +1,25 @@
+{
+  "name": "AI apps",
+  "description": "Chat, agents and generators.",
+  "order": 430,
+  "seo": {
+    "title": "AI apps animations | RGBLibrary",
+    "description": "14 free ai apps animations to copy. Chat, agents and generators."
+  },
+  "items": [
+    ["Thinking dots", "dots"],
+    ["Answer typewriter", "type"],
+    ["Generating shimmer", "shimmer"],
+    ["AI chat", "chat"],
+    ["Voice waves", "waves"],
+    ["Agent steps", "stepper"],
+    ["Neural orbit", "orbit"],
+    ["Image reveal", "circle"],
+    ["Prompt blur-in", "blurin"],
+    ["Token count", "count"],
+    ["Model usage chart", "chart"],
+    ["Processing ring", "ring"],
+    ["Insight sparks", "like"],
+    ["Aurora assistant", "aurora"]
+  ]
+}

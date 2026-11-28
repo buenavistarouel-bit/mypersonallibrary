@@ -1,0 +1,25 @@
+{
+  "name": "Login and signup",
+  "description": "Screens before the app opens.",
+  "order": 320,
+  "seo": {
+    "title": "Login and signup animations | RGBLibrary",
+    "description": "14 free login and signup animations to copy. Screens before the app opens."
+  },
+  "items": [
+    ["Login card", "login"],
+    ["Sign-in spinner", "spin"],
+    ["Remember me switch", "toggle"],
+    ["Code entry", "otp"],
+    ["Password strength", "strength"],
+    ["Agree checkbox", "checkbox"],
+    ["Success check", "check"],
+    ["Magic link sent", "toast"],
+    ["Steps signup", "stepper"],
+    ["Card rise", "rise"],
+    ["Account avatars", "avatars"],
+    ["Error shake", "wobble"],
+    ["Scan to log in", "scan"],
+    ["Loading skeleton", "skeleton"]
+  ]
+}

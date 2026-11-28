@@ -1,0 +1,25 @@
+{
+  "name": "Interactive 3D",
+  "description": "Scenes that answer the pointer.",
+  "order": 230,
+  "seo": {
+    "title": "Interactive 3D animations | RGBLibrary",
+    "description": "14 free interactive 3d animations to copy. Scenes that answer the pointer."
+  },
+  "items": [
+    ["Tilt card", "tilt"],
+    ["Cube viewer", "cube"],
+    ["Orbit ring", "orbit"],
+    ["Globe spin", "globe"],
+    ["Flip card", "flip"],
+    ["Drag deck", "deck"],
+    ["Click like", "like"],
+    ["Hover lift", "lift"],
+    ["Pointer spotlight", "spotlight"],
+    ["Ripple press", "ripple"],
+    ["Before and after drag", "beforeafter"],
+    ["Range control", "slider"],
+    ["Morph on click", "morph"],
+    ["Toggle 3D", "toggle"]
+  ]
+}

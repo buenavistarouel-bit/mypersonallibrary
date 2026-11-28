@@ -1,0 +1,25 @@
+{
+  "name": "Modals, toasts and drawers",
+  "description": "Layers that appear above the page.",
+  "order": 140,
+  "seo": {
+    "title": "Modals, toasts and drawers animations | RGBLibrary",
+    "description": "14 free modals, toasts and drawers animations to copy. Layers that appear above the page."
+  },
+  "items": [
+    ["Toast slide", "toast"],
+    ["Side drawer", "drawer"],
+    ["Pop modal", "modal"],
+    ["Bottom sheet", "sheet"],
+    ["Tooltip", "tooltip"],
+    ["Dropdown menu", "dropdown"],
+    ["Zoom dialog", "zoom"],
+    ["Alert bell", "bell"],
+    ["Undo snackbar", "toast"],
+    ["Confirm check", "check"],
+    ["Curtain overlay", "curtain"],
+    ["Circle reveal modal", "circle"],
+    ["Menu burger", "burger"],
+    ["Notice pulse", "pulse"]
+  ]
+}
