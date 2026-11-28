@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  // Set this to the real domain before going live; canonical URLs and a sitemap need it. [CONFIRM: domain]
-  // site: 'https://example.com',
+  // The live address. Canonical URLs (and a sitemap later) use it. Change it if a custom domain is added.
+  site: 'https://mypersonallibrary.vercel.app',
   trailingSlash: 'always'
 });
